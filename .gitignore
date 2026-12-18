@@ -1,0 +1,13 @@
+# Sessão do navegador (contém cookies/login da Yooga) - NUNCA subir
+perfil_yooga/
+
+# Logs gerados pelo robô
+log_*.csv
+
+# Planilha real da loja (dados do negócio)
+produtos.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
